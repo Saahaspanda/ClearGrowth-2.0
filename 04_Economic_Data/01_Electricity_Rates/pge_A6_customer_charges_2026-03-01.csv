@@ -1,0 +1,3 @@
+tariff,charge,value,unit,effective_from,notes
+A-6 Small General Time-of-Use Service,Customer charge - single phase,0.32854,USD per meter per day,2026-03-01,Fixed customer charge; not included in per-kWh energy rates.
+A-6 Small General Time-of-Use Service,Customer charge - poly-phase,0.82136,USD per meter per day,2026-03-01,Fixed customer charge; not included in per-kWh energy rates.

@@ -1,0 +1,7 @@
+equipment,include_in_baseline,rated_power_W,quantity,hours_per_day,days_per_year,annual_energy_kWh,source_or_assumption,notes
+Exhaust / ventilation fan,"Yes, if fan-ventilated scenario",,,,,,,Use product nameplate power and a justified schedule. Natural ventilation scenario may omit powered exhaust fans.
+Horizontal air circulation fan,Optional,,,,,,,Include only if the chosen greenhouse design uses it.
+Evaporative cooling pump / fog pump,Optional cooling scenario,,,,,,,Keep separate from fan energy where possible.
+Mechanical cooling / HVAC,Not assumed in baseline,,,,,,,Only include if justified by the thermal model; could dominate electricity demand.
+Irrigation / nutrient pump,"Yes, if powered pump is part of design",,,,,,,Use pump nameplate power and irrigation schedule.
+Controls and sensors,Optional / small load,,,,,,,"Include controller, data logger, sensors only if powered continuously."

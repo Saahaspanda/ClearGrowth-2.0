@@ -1,0 +1,9 @@
+parameter,value,unit,status
+PAR energy fraction,0.45,fraction,Literature-based approximation
+Photon conversion,4.57,micromol/J,Literature-based approximation
+Baseline roof PAR transmission,0.85,fraction,Provisional assumption; verify glazing
+Roof-to-floor factor,1.0,factor,Idealized upper-bound simplification
+Lettuce minimum DLI,12.0,mol/m²/day,Phase 3 literature reference
+Lettuce central DLI,15.0,mol/m²/day,Project-selected midpoint
+Lettuce upper reference DLI,17.0,mol/m²/day,Phase 3 literature reference
+Local timezone,America/Los_Angeles,timezone,California local calendar time

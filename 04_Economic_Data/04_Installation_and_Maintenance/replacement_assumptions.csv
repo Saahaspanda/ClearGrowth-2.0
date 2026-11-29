@@ -1,0 +1,8 @@
+scenario_or_component,component,interval_or_value,unit,data_class_and_basis,source_or_assumption_id,modeling_guidance
+Conservative,OPV module system,5,years,"Modeled scenario anchored to ≥5-year outdoor OPV study, not warranty",S6,Use as conservative replacement timing sensitivity; not prediction of failure at year 5.
+Central sensitivity,OPV module system,10,years,Unverified scenario assumption,Assumption R1,"Only use as scenario, pending supplier lifetime/warranty and local field test."
+Optimistic sensitivity,OPV module system,15,years,Unverified scenario assumption,Assumption R1,Do not present as established OPV lifetime.
+Conventional comparator,PV inverter,15,years,Illustrative conventional PV replacement assumption,S4,Separate inverter replacement reserve from OPV module replacement.
+OPV module replacement unit cost,USD/Wdc,TBD,not applicable,Supplier quote required; module cost unavailable,Assumption R2,"Include removal/disposal, new module, mounting/interface, wiring reconnection and recommissioning."
+Replacement labor,USD/hour,50 / 75 / 100,2026 USD/hour,Modeled sensitivity; not quote,Assumption A1,Use crew-hours and access/equipment separately.
+Removal/disposal/recycling,USD/m2 or USD/project,TBD,2026 USD,Unpriced model input,Assumption R3,Confirm product material composition and local waste/recycling route.

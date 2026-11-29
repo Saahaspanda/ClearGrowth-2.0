@@ -1,0 +1,3 @@
+arrangement,definition,allocation_rule,interpretation
+Distributed,Split total PV area equally between north and south roof faces.,North PV area = total PV area / 2; south PV area = total PV area / 2.,"At all tested coverage levels through 80%, neither face exceeds 80% coverage."
+South-priority,Fill south-facing roof slope first; allocate any remaining PV area to north-facing slope.,"South PV area = min(total PV area, one face area); north PV area = max(0, total PV area - one face area).","At 0%, 20%, and 40% total roof coverage, all PV fits on south face; at 60% and 80%, south face is full and balance goes north."

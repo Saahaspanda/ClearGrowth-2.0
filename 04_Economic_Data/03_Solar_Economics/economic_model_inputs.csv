@@ -1,0 +1,8 @@
+parameter,value,unit,status,notes
+Electricity import price,,USD/kWh,RESEARCH INPUT REQUIRED,Enter rate(s) from the applicable current PG&E tariff; time-of-use periods may require hourly matching.
+Export credit,,USD/kWh,RESEARCH INPUT REQUIRED,Only include if modeling grid exports. Check applicable interconnection/export compensation rules and vintage.
+PV installed cost,,USD/Wdc,SCENARIO INPUT,Do not directly apply standard crystalline-silicon benchmarks to semi-transparent PV without explaining the proxy.
+Annual O&M,,USD/kWdc-year,SCENARIO INPUT,DOE/NLR reference benchmarks are provided separately; adapt cautiously.
+Project lifetime,25,years,ILLUSTRATIVE ASSUMPTION,Sensitivity-test this; do not present as guaranteed panel life.
+Discount rate,,fraction/year,USER / SOURCE INPUT,Choose and justify for net-present-value calculations; leave blank until justified.
+Inverter/system losses,,fraction,MODEL INPUT REQUIRED,Document the source or treat as sensitivity range.

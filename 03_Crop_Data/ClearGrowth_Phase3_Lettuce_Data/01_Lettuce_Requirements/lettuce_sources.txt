@@ -1,0 +1,42 @@
+CLEARGROWTH 2.0 — PHASE 3 SOURCE REGISTER
+
+L1 — Virginia Cooperative Extension
+Title: Calculating and Using Daily Light Integral (DLI): An Introductory Guide
+Publisher: Virginia Cooperative Extension
+URL: https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-720/spes-720.html
+PDF: https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-720/SPES-720.pdf
+Relevant location: Table 3, suggested average DLI for example crops.
+Reported lettuce DLI: 12–17 mol m-2 day-1.
+Notes: The publication stresses that appropriate DLI varies with plant type, age and production goals.
+
+L2 — Minimum Light Requirements for Indoor Gardening of Lettuce
+Journal: HortTechnology / American Society for Horticultural Science (2019)
+DOI: https://doi.org/10.2134/urbanag2019.03.0001
+URL: https://acsess.onlinelibrary.wiley.com/doi/10.2134/urbanag2019.03.0001
+Reported finding: For indoor red-leaf lettuce, at least 6.5 mol m-2 day-1 was suggested, with 9.7 mol m-2 day-1 preferable for improved growth, nutritional attributes and visual appeal.
+Notes: This is an indoor red-leaf lettuce context, not the main greenhouse production target.
+
+L3 — University of Kentucky Cooperative Extension
+Title: Hydroponic Lettuce Production in Controlled Environments
+PDF: https://ccd.uky.edu/sites/default/files/2026-02/ccd-cp-63_hydrolettuce_accessible-2.pdf
+Reported guidance: Daytime air temperature should not exceed about 75°F (24°C); nighttime about 65°F (18°C); optimal DLI 12–17 mol m-2 day-1.
+Notes: Use as a production guide, not a universal physiological limit. Temperature response depends on cultivar and growing conditions.
+
+L4 — Determination of optimal daily light integral (DLI) for indoor cultivation of iceberg lettuce in an indigenous vertical hydroponic system
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10322904/
+Relevant location: Introduction / literature review.
+Reported discussion: DLI for lettuce commonly falls around 12–16 mol m-2 day-1 depending on cultivar and conditions; discusses PPFD values used in controlled-environment studies.
+Notes: Research context is indoor hydroponics; use as supporting literature rather than a universal greenhouse prescription.
+
+LIGHT-METRIC DEFINITIONS
+- PAR: conventionally 400–700 nm.
+- PPFD: instantaneous photon flux density in the PAR band, usually micromol m-2 s-1.
+- DLI: integrated PAR photons received per square metre per day, mol m-2 day-1.
+- Hourly-mean PPFD conversion: DLI = sum(PPFD_hourly × 3600) / 1,000,000.
+
+IMPORTANT MODELING CAUTIONS
+1. Do not convert NASA POWER ALLSKY_SFC_SW_DWN (solar energy in kWh/m2) directly into DLI without a documented solar-spectrum / PAR conversion method.
+2. DLI must be estimated at crop-canopy height, after greenhouse-cover, frame, roof orientation, PV spectral transmission, reflection and shading effects are accounted for.
+3. AVT is not PAR transmittance. Use PAR transmittance or spectral transmission across 400–700 nm.
+4. DLI range is a reference band, not a guarantee of yield. Cultivar, age, temperature, CO2, water, nutrition and photoperiod also affect crop response.
+5. Keep the indoor red-leaf minimum-light study separate from the general greenhouse DLI recommendation.

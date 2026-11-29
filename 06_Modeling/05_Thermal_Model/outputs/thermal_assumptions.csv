@@ -1,0 +1,12 @@
+parameter,value,unit,status
+Clear roof solar transmittance,0.75,fraction,Provisional assumption
+OPV solar transmittance,0.25,fraction,Provisional assumption; not APT
+Clear roof absorptance,0.15,fraction,Provisional assumption
+OPV solar absorptance,0.5,fraction,Provisional assumption
+OPV inward heat fraction,0.5,fraction,Provisional assumption
+Envelope U-value,3.5,W/m²/K,Provisional assumption
+Ventilation rate,10.0,air changes/hour,Fixed screening assumption
+Effective thermal capacity,4000000.0,J/K,Provisional model parameter
+Cooling setpoint,24.0,°C,Project comparison target
+Solar heat retention,0.9,fraction,Provisional assumption
+Calculation steps per hour,4.0,steps,Numerical calculation setting

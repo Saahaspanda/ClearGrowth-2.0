@@ -1,0 +1,7 @@
+cost_item,estimate,unit,source,notes
+Semi-transparent PV modules,,USD/W or USD/m2,,Seek product-specific quotes or published module costs; conventional PV benchmarks are only proxies.
+Mounting / roof integration,,USD/project or USD/m2,,Greenhouse-specific structural and waterproofing costs may differ substantially.
+Inverter and electrical balance of system,,USD/project or USD/W,,Define system size and AC/DC conversion assumptions.
+Installation labor,,USD/project,,Small custom greenhouse installation may not scale like a large commercial PV project.
+Cleaning and inspection,,USD/year,,Specify cleaning frequency and access assumptions.
+Replacement / repair,,USD/event or USD/year,,State component lifetime assumptions and uncertainty.

@@ -1,0 +1,4 @@
+scenario,description,purpose
+A - Passive / naturally ventilated,Roof/side vents; no mechanical cooling; only essential irrigation/control loads,Low-electricity reference case
+B - Fan ventilated,Natural vents plus thermostatically controlled exhaust/air circulation fans,Moderate active ventilation case
+C - Evaporative cooled,Fans plus pad-fan or fog cooling equipment,Higher cooling-energy case; include only if thermal analysis supports it

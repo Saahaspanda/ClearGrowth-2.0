@@ -1,0 +1,9 @@
+parameter,value,unit,value_origin,notes
+greenhouse_type,A-frame,categorical,Project specification,Held constant
+width,6.0,m,Project specification,Across gable; total horizontal span
+length,12.0,m,Project specification,Along ridge; east-west orientation
+eave_height,1.5,m,Project specification,Vertical height at eaves
+ridge_height,4.5,m,Project specification,Vertical height at ridge
+ridge_orientation,East-West,categorical,Project specification,North and south roof faces
+crop,Lettuce,categorical,Project specification,Crop context only; no crop response predicted by geometry
+location,"Dublin, California",categorical,Project specification,Location context; geometry unaffected

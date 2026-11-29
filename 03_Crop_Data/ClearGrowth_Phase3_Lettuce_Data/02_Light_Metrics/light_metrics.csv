@@ -1,0 +1,5 @@
+﻿metric,value,unit,definition,notes
+PAR wavelength band,400–700,nm,Photosynthetically active radiation band used for conventional PPFD/DLI measurements,Use panel spectral transmittance across this band where available.
+DLI,,mol m-2 day-1,Daily total number of PAR photons incident on a unit area,Integrate PPFD over the full day.
+PPFD,,umol m-2 s-1,Instantaneous photosynthetic photon flux density,Must be measured or estimated at crop-canopy height.
+DLI conversion,"sum(PPFD_hourly × 3600) / 1,000,000",mol m-2 day-1,Convert hourly mean PPFD to daily molar photon integral,"For hourly mean PPFD values. For irregular intervals, multiply each PPFD by its actual interval duration in seconds."

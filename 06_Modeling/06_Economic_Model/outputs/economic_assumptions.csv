@@ -1,0 +1,9 @@
+parameter,value,unit,status
+Base electricity rate,0.42,USD/kWh,Provisional blended-rate assumption
+Cooling COP,3.0,ratio,Provisional cooling-system assumption
+Export credit,0.0,USD/kWh,No export revenue included
+Generation,Gross DC electricity,category,Before inverter and system losses
+Energy demand included,Cooling electricity only,category,Other equipment loads excluded
+Solar matching,Same-hour matching,category,No battery storage modeled
+Installation costs,Not included,category,Requires verified project-specific inputs
+Maintenance costs,Not included,category,Requires verified project-specific inputs

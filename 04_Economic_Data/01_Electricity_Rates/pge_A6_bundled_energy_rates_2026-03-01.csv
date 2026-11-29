@@ -1,0 +1,6 @@
+tariff,rate_period,rate_USD_per_kWh,season,effective_from,status,notes
+A-6 Small General Time-of-Use Service,Peak Summer,0.48193,Summer,2026-03-01,Official PG&E bundled total rate,Use only as a provisional small-general-service scenario; confirm account eligibility and exact time-period mapping before final hourly bill model.
+A-6 Small General Time-of-Use Service,Part-Peak Summer,0.44042,Summer,2026-03-01,Official PG&E bundled total rate,Same caveat as above.
+A-6 Small General Time-of-Use Service,Off-Peak Summer,0.38794,Summer,2026-03-01,Official PG&E bundled total rate,Same caveat as above.
+A-6 Small General Time-of-Use Service,Part-Peak Winter,0.37889,Winter,2026-03-01,Official PG&E bundled total rate,Same caveat as above.
+A-6 Small General Time-of-Use Service,Off-Peak Winter,0.37785,Winter,2026-03-01,Official PG&E bundled total rate,Same caveat as above.

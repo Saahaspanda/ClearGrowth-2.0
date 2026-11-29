@@ -1,0 +1,36 @@
+CLEARGROWTH 2.0 - INTEGRATION VALIDATION
+=======================================================
+
+Total scenarios: 17
+Unique scenarios: 17
+Duplicate scenario IDs: 0
+Maximum generation difference: 0.00000000 kWh/year
+
+Missing numeric values:
+None
+
+Scenario IDs:
+- Baseline_0pct
+- OPV1_20pct_distributed
+- OPV1_20pct_south_priority
+- OPV1_40pct_distributed
+- OPV1_40pct_south_priority
+- OPV1_60pct_distributed
+- OPV1_60pct_south_priority
+- OPV1_80pct_distributed
+- OPV1_80pct_south_priority
+- OPV2_20pct_distributed
+- OPV2_20pct_south_priority
+- OPV2_40pct_distributed
+- OPV2_40pct_south_priority
+- OPV2_60pct_distributed
+- OPV2_60pct_south_priority
+- OPV2_80pct_distributed
+- OPV2_80pct_south_priority
+
+Solar resource averages:
+mean_annual_GHI_kWh_m2: 1942.8367
+mean_annual_north_POA_kWh_m2: 967.4202
+mean_annual_south_POA_kWh_m2: 2127.2349
+
+NOTE: This report checks dataset integration. It does not establish physical model validation.

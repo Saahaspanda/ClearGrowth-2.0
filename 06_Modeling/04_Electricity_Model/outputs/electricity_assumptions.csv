@@ -1,0 +1,11 @@
+parameter,value,unit,status
+OPV1 efficiency,0.035,fraction,Phase 2 research-device value
+OPV2 efficiency,0.03,fraction,Phase 2 research-device value
+Temperature factor,1.0,factor,No temperature correction applied
+Electrical derate,1.0,factor,No system losses applied
+North roof area,50.91168824543142,m²,Phase 5 geometry
+South roof area,50.91168824543142,m²,Phase 5 geometry
+Total roof area,101.82337649086284,m²,Phase 5 geometry
+Greenhouse floor area,72.0,m²,Phase 5 geometry
+Generation type,Gross DC,category,Before inverter conversion and system losses
+Solar input,Hourly plane-of-array irradiance,W/m²,Model 1 output

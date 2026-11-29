@@ -1,0 +1,20 @@
+ClearGrowth 2.0 — Phase 4 source list
+Accessed: 2026-11-24
+
+1. PG&E — Electric Rates (current and historic rates; commercial/general service schedules)
+https://www.pge.com/tariffs/en/rate-information/electric-rates.html
+
+2. PG&E — Rate Information / Tariff Schedule List (includes A-1, A-6, AG and other schedules)
+https://www.pge.com/tariffs/en.html
+
+3. PG&E — Time-of-Use Rate Plans (business time-of-use periods; peak 4–9 p.m. daily)
+https://www.pge.com/en/account/rate-plans/time-of-use-rate-plans.html
+
+4. U.S. Department of Energy — Solar Photovoltaic System Cost Benchmarks (2025 Q1 benchmark values)
+https://www.energy.gov/cmei/systems/solar-photovoltaic-system-cost-benchmarks
+
+5. National Laboratory of the Rockies — Solar Installed System Cost Analysis and benchmark datasets
+https://www.nlr.gov/solar/market-research-analysis/solar-installed-system-cost
+
+Research note:
+PG&E tariffs and prices can change. The project should record the exact tariff PDF/sheet, effective date, service category, and applicable time periods when numeric rates are entered. Do not copy a generic average electricity price as if it were the actual greenhouse tariff.

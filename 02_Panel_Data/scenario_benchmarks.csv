@@ -1,0 +1,42 @@
+CLEARGROWTH 2.0 — PHASE 2 SOURCE REGISTER
+
+S1 — 2025 Applied Energy paper
+Title: Energy performance and crop yield production of a semitransparent photovoltaic greenhouse
+Authors: A. Moreno, D. Chemisana, E.F. Fernández
+Publication: Applied Energy 382 (15 March 2025), article 125285
+DOI: https://doi.org/10.1016/j.apenergy.2025.125285
+Open full text PDF: https://repositori.udl.cat/bitstreams/bb33eb83-30ba-4a90-b8f9-ea54ea6397d1/download
+Relevant locations: Table 1 (AVT, crop growth factor, APT); Section 3.2 (PCE and temperature coefficient).
+Use: Primary comparable OPV1/OPV2 inputs. Study sites were Almeria, Spain and Agadir, Morocco, so these panel properties can be used as technology inputs but the study's greenhouse outcomes should not be transferred directly to Dublin.
+
+S2 — California Energy Commission report
+Title: “Smart Greenhouse”: Integrated Photovoltaics/Photosynthesis for Energy and Food
+Authors: Yang Yang, Ying Zhang, Yepin Zhao, Jinsung Kim
+Publication: California Energy Commission, CEC-500-2024-017 (March 2024)
+Publication page: https://www.energy.ca.gov/publications/2024/smart-greenhouse-integrated-photovoltaics-photosynthesis-energy-and-food
+Direct PDF: https://www.energy.ca.gov/sites/default/files/2024-03/CEC-500-2024-017.pdf
+Relevant locations: Table 4; report PDF pp. 26–27; report lines around Table 4.
+Use: California-specific benchmark. TOPV with L-G interlayer: PCE 13.5 ± 0.4%, AVT 21.5 ± 0.3%, PCE retention 84.8 ± 3.7% after 1008 hours of continuous 1-sun illumination. AVT is not PAR transmittance.
+
+S3 — 2020 Applied Sciences paper
+Title: Simulation of Radiation and Crop Activity in a Greenhouse Covered with Semitransparent Organic Photovoltaics
+Authors: Catherine Baxevanou et al.
+Publication: Applied Sciences 10(7), 2550 (8 April 2020)
+DOI: https://doi.org/10.3390/app10072550
+Full text: https://www.mdpi.com/2076-3417/10/7/2550
+Use: Scenario benchmark only. Modeled OPV/cover combinations at 30%, 45%, and 60% normal PAR transmittance. PAR integral reductions vs bare polyethylene were 77%, 66%, and 52%; simulated photosynthesis-rate reductions were 33%, 21%, and 12%; annual electricity per greenhouse length meter was 323, 242, and 158 kWh/m/year respectively. The 60% PAR-transmittance combination corresponded to 47% roof coverage. These are not panel datasheet values.
+
+S4 — 2022 AgriEngineering field study
+Title: Evaluating the Performance of Flexible, Semi-Transparent Large-Area Organic Photovoltaic Arrays Deployed on a Greenhouse
+Authors: Rebekah Waller, Murat Kacira, Esther Magadley, Meir Teitel, Ibrahim Yehia
+Publication: AgriEngineering 4(4), 969–992 (19 October 2022)
+DOI: https://doi.org/10.3390/agriengineering4040062
+Full text: https://www.mdpi.com/2624-7402/4/4/62
+Use: Outdoor performance benchmark. Six arrays deployed on a Tucson greenhouse had 1.82% overall average PCE. Abstract reports 32.6% normalized PCE loss; detailed Table 2 reports 38.6% for all arrays. Preserve this discrepancy. Do not use ~20% PAR transmittance as a direct measurement of these six arrays; it is a value for related modules discussed from an earlier study in the introduction.
+
+IMPORTANT DATA RULES
+1. Do not merge specifications from different studies into a fictional panel.
+2. Do not treat average visible transmittance (AVT) as equal to PAR transmittance or average photosynthetic transmittance (APT).
+3. Keep modeled cover scenarios separate from measured panel/module specifications.
+4. Record missing values as blank / not reported, not zero.
+5. A positive temperature coefficient in the 2025 OPV study is technology-specific; do not generalize it to all PV technologies.

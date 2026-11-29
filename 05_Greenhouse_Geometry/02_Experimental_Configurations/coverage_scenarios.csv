@@ -1,0 +1,6 @@
+coverage_percent,total_pv_area_m2,uncovered_roof_area_m2,notes
+0,0.0,101.82337649086284,Shared geometric coverage level; 0% baseline represented once in complete matrix.
+20,20.36467529817257,81.45870119269028,Coverage is percentage of total sloped roof area.
+40,40.72935059634514,61.0940258945177,Coverage is percentage of total sloped roof area.
+60,61.094025894517706,40.72935059634514,Coverage is percentage of total sloped roof area.
+80,81.45870119269028,20.364675298172564,Coverage is percentage of total sloped roof area.

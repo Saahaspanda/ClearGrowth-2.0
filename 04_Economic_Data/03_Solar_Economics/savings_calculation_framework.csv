@@ -1,0 +1,7 @@
+metric,formula,unit,notes
+PV energy used on site,"sum(min(PV_generation_t, greenhouse_load_t))",kWh/year,Must match generation and load at same time interval.
+Avoided electricity cost,sum(PV_energy_used_on_site_t × applicable_import_rate_t),USD/year,Use applicable PG&E tariff time period for each interval.
+Grid export energy,"sum(max(PV_generation_t - greenhouse_load_t, 0))",kWh/year,Only if export is allowed and interconnection is modeled.
+Export credit value,sum(export_energy_t × applicable_export_credit_t),USD/year,Do not use A-6 import rate as export credit; export compensation is a separate tariff/program.
+Net annual operating benefit,avoided_cost + export_credit - annual_O&M,USD/year,"Before capital recovery, taxes, financing, replacement and other fixed bill charges."
+Simple payback,installed_cost / net_annual_operating_benefit,years,Only if net annual operating benefit is positive; report as rough screening metric.

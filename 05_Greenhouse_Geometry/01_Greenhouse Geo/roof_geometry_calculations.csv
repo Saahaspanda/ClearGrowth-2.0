@@ -1,0 +1,9 @@
+parameter,calculated_value,unit,equation,substitution
+roof_rise,3.0,m,ridge_height - eave_height,4.5 - 1.5
+half_span,3.0,m,width / 2,6 / 2
+roof_slope_length,4.242640687119285,m,sqrt(roof_rise^2 + half_span^2),sqrt(3^2 + 3^2)
+roof_angle,45.0,degrees,atan(roof_rise / half_span),atan(3 / 3)
+north_roof_face_area,50.91168824543142,m2,length * roof_slope_length,12 * sqrt(18)
+south_roof_face_area,50.91168824543142,m2,length * roof_slope_length,12 * sqrt(18)
+total_sloped_roof_area,101.82337649086284,m2,north_face_area + south_face_area,2 * 12 * sqrt(18)
+greenhouse_floor_area,72.0,m2,width * length,6 * 12

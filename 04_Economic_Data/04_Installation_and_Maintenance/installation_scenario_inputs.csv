@@ -1,0 +1,20 @@
+scenario,input_name,value,unit,data_class,source_or_assumption_id,notes
+Low,Installation labor,50,USD/hour,Assumption,A1,Fully burdened rate sensitivity; replace with Dublin-area contractor quote.
+Base,Installation labor,75,USD/hour,Assumption,A1,Fully burdened rate sensitivity; not reported market price.
+High,Installation labor,100,USD/hour,Assumption,A1,Fully burdened rate sensitivity; not reported market price.
+Low,Annual cleaning events,2,events/year,Assumption,M1,Set based on observed soiling and horticultural operations.
+Base,Annual cleaning events,4,events/year,Assumption,M1,Set based on observed soiling and horticultural operations.
+High,Annual cleaning events,6,events/year,Assumption,M1,Set based on observed soiling and horticultural operations.
+Low,Cleaning crew-hours per event,1,crew-hour/event,Assumption,M2,Small-roof labor planning input.
+Base,Cleaning crew-hours per event,2,crew-hour/event,Assumption,M2,Small-roof labor planning input.
+High,Cleaning crew-hours per event,4,crew-hour/event,Assumption,M2,Small-roof labor planning input.
+Low,Maintenance labor rate,50,USD/hour,Assumption,M3,Fully burdened rate sensitivity.
+Base,Maintenance labor rate,75,USD/hour,Assumption,M3,Fully burdened rate sensitivity.
+High,Maintenance labor rate,100,USD/hour,Assumption,M3,Fully burdened rate sensitivity.
+Conservative,OPV module replacement interval,5,years,Assumption informed by limited field study,S6,No failure at year 5 implied; stress-test lifecycle economics.
+Base sensitivity,OPV module replacement interval,10,years,Unverified assumption,R1,Use only as sensitivity until vendor warranty data exist.
+Optimistic sensitivity,OPV module replacement interval,15,years,Unverified assumption,R1,Use only as sensitivity until vendor warranty data exist.
+All cases,OPV module purchase price,,USD/Wdc,Unknown / supplier quote required,A7,Do not fill with silicon PV module prices.
+All cases,Mounting and structural integration,,USD/m2 or USD/project,Unknown / design-specific quote required,A2-A3,"Needs greenhouse roof material, load capacity, attachment and waterproofing design."
+All cases,Electrical BOS and inverter/controller,,USD/project or USD/Wdc,Unknown / architecture-specific quote required,A4-A5,"Requires OPV IV curves, voltage/current limits and wiring topology."
+Context only,Conventional commercial PV system cost,1.66,USD/Wdc,Reported 2024 benchmark; not OPV estimate,S10,Use as broad comparator only; exclude from OPV modeled CAPEX.

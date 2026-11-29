@@ -1,0 +1,8 @@
+scenario,roof_PV_coverage_percent,panel_case,arrangement,purpose
+Coverage 0%,0,No PV,None,Reference greenhouse without PV
+OPV1 20%,20,OPV1,Distributed,Low-coverage comparison
+OPV1 40%,40,OPV1,Distributed,Mid-coverage comparison
+OPV1 60%,60,OPV1,Distributed,High-coverage comparison
+OPV2 20%,20,OPV2,Distributed,Higher-transmission comparison
+OPV2 40%,40,OPV2,Distributed,Higher-transmission comparison
+OPV2 60%,60,OPV2,Distributed,Higher-transmission comparison

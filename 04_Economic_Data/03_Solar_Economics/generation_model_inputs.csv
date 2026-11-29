@@ -1,0 +1,8 @@
+input_or_output,symbol,unit,value,source_or_method
+Roof plane-of-array irradiation,H_POA,kWh/m2/year,,Calculate from hourly weather + roof tilt/azimuth; do not substitute horizontal GHI without transposition.
+Active PV area,A_PV,m2,,Derived from greenhouse roof geometry × coverage fraction.
+Panel power conversion efficiency,eta_STC,fraction,,Phase 2 panel data: OPV1 0.035; OPV2 0.030.
+Temperature adjustment,f_temp,fraction,,Apply only after verifying the source's temperature coefficient sign and reference temperature.
+Electrical/system derate,f_loss,fraction,,"Document inverter, wiring, mismatch, soiling, degradation and availability; do not copy silicon-PV defaults blindly."
+Estimated annual DC electricity,E_DC,kWh/year,,H_POA × A_PV × eta_STC × f_temp × f_loss.
+Estimated annual AC electricity,E_AC,kWh/year,,"E_DC × inverter efficiency, if inverter conversion is modeled."
